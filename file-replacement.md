@@ -1,5 +1,7 @@
 
-File replacement essentially work by making the game look for your mod's files instead of trying to load the files in the game folder. This means your game files are never edited or replaced directly, the game will simply load your own file.
+Files replacement essentially work by making the game looks for your mod's files instead of trying to load the files in the game folder. This means the game files are never edited or replaced directly, the game will simply load your own mod files instead.
+
+Two methods exist so far to do it, the second one is recommended for better mods compatibility.
 
 If you have [[set up your mod|set-up-your-mod]], you should have a mod folder now. <br>
 
