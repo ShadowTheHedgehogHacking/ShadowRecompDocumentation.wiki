@@ -1,9 +1,9 @@
 
 File replacement essentially work by making the game look for your mod's files instead of trying to load the files in the game folder. This means your game files are never edited or replaced directly, the game will simply load your own file.
 
-# Basic file replacement
-
 If you have [[set up your mod|set-up-your-mod]], you should have a mod folder now. <br>
+
+# Basic file replacement
 
 #
 First, create a "game" folder in your mod's folder if you don't have one already, then do the following:
@@ -20,9 +20,6 @@ Individual file replacement is a powerful feature that allow you to replace a sp
 This method also allow you to replace a bunch of assets in many .one at all, such as events, useful for victory animation since each stage and mission clear is its own event.
 
 ## How Individual File Replacement Work
-
-If you have [[set up your mod|set-up-your-mod]], you should have a mod folder now. <br>
-#
 
 Create a `replace.ini` file in your mod folder and open it with your favorite text editor.
 This file should contains the path of the archive you are editing, the name of the assets you want to replace, and the path of your modded asset.
