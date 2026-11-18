@@ -1,0 +1,45 @@
+
+File replacement essentially work by making the game look for your mod's files instead of trying to load the files in the game folder. This means your game files are never edited or replaced directly, the game will simply load your own file.
+
+# Basic file replacement
+
+If you have [[set up your mod|set-up-your-mod]], you should have a mod folder now. <br>
+
+#
+First, create a "game" folder in your mod's folder if you don't have one already, then do the following:
+
+1. Copy the file you want to edit
+2. Edit it using the tool of your choice
+3. Place the edited file in your mod's system folder, it must be named the same as the file you are replacing. For example if you are editing `GAMEPATH\game\character/shadow.one`, the edited file will be in `GAMEPATH\mods\YOURMOD\game\shadow.one`.
+
+The mod loader then links files on startup.
+
+# Individual File Replacement
+
+Individual file replacement is a powerful feature that allow you to replace a specific asset of an archive such as `.one` or `.afs` without replacing the entire archive, in other word, modA can replace for example the .dff file of Shadow.one, while modB will replace the .txd file of Shadow.one, none of the mods will replace the full archive which maximize compatibility.
+This method also allow you to replace a bunch of assets in many .one at all, such as events, useful for victory animation since each stage and mission clear is its own event.
+
+## How Individual File Replacement Work
+
+If you have [[set up your mod|set-up-your-mod]], you should have a mod folder now. <br>
+#
+
+Create a `replace.ini` file in your mod folder and open it with your favorite text editor.
+This file should contains the path of the archive you are editing, the name of the assets you want to replace, and the path of your modded asset.
+
+Example:
+Say I want to replace only shadow's model, I'd do:
+
+<img width="421" height="56" alt="image" src="https://github.com/user-attachments/assets/1ad91f59-6213-4f38-8711-9c0609a897fe" />
+
+`[character/Shadow.one]` <br>
+`SHADOW!LOCATOR.DFF=model/MyCustomDff.DFF` <br>
+
+`[character/Shadow.one]` = Path of the .one <br>
+`SHADOW!LOCATOR.DFF` = name of the asset I want to replace inside the .one <br>
+`model/MyCustomDff.DFF` = path of my custom dff file <br>
+
+The path of your custom assets can be whatever as long as it's in your mod folder, you are free to create many sub directories for organization purpose.
+Save and the game should automatically pick your change as long as all the information are correct.
+
+That's it.
