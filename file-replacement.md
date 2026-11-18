@@ -38,7 +38,8 @@ Say I want to replace only shadow's model, I'd do:
 `SHADOW!LOCATOR.DFF` = name of the asset I want to replace inside the .one <br>
 `model/MyCustomDff.DFF` = path of my custom dff file <br>
 
-The path of your custom assets can be whatever as long as it's in your mod folder, you are free to create many sub directories for organization purpose.
-Save and the game should automatically pick your change as long as all the information are correct.
+The path of your custom assets can be whatever as long as it's in your mod folder, you are free to create as many sub directories as you want for organization purpose.
+
+Once you added all the files change needed, save your `replace.ini` and the loader should automatically pick your change as long as all the information are correct.
 
 That's it.
