@@ -7,7 +7,6 @@ If you have [[set up your mod|set-up-your-mod]], you should have a mod folder no
 
 # Basic file replacement
 
-#
 First, create a "game" folder in your mod's folder if you don't have one already, then do the following:
 
 1. Copy the file you want to edit
@@ -26,20 +25,33 @@ This method also allow you to replace a bunch of assets in many .one at all, suc
 Create a `replace.ini` file in your mod folder and open it with your favorite text editor.
 This file should contains the path of the archive you are editing, the name of the assets you want to replace, and the path of your modded asset.
 
-Example:
-Say I want to replace only shadow's model, I'd do:
+### Example 1 - DFF Replacement inside a `.one`:
+Say I want to replace only Shadow's model, I'd do:
 
 <img width="421" height="56" alt="image" src="https://github.com/user-attachments/assets/1ad91f59-6213-4f38-8711-9c0609a897fe" />
 
 `[character/Shadow.one]` <br>
 `SHADOW!LOCATOR.DFF=model/MyCustomDff.DFF` <br>
 
+Basically:<br>
 `[character/Shadow.one]` = Path of the .one <br>
-`SHADOW!LOCATOR.DFF` = name of the asset I want to replace inside the .one <br>
+`SHADOW!LOCATOR.DFF` = name of the dff I want to replace inside the .one <br>
 `model/MyCustomDff.DFF` = path of my custom dff file <br>
 
 The path of your custom assets can be whatever as long as it's in your mod folder, you are free to create as many sub directories as you want for organization purpose.
 
 Once you added all the files change needed, save your `replace.ini` and the loader should automatically pick your change as long as all the information are correct.
+
+### Example 2 - Add / Replace Textures inside a `.txd`:
+
+TXD are different, rather than having raw textures replacement like direct `png` or `dds` link, the Mod Loader allow to append one or more TXDs into an existing one.
+This method also allows you to replace a texture inside the parent TXD that you are targeting. In order to do that, one of your TXD has to have a texture name that match the one you want to replace, if that happens, the game will skip the original texture and load yours instead.
+Say I want to replace or add texture for shadow's model, I'd do:
+
+`[character/Shadow.one]` = Path of the .one <br>
+`texture.txd` += name of the TXD I want to append inside the original parent txd <br>
+`textures/MyCustomTex.TXD` = path of my custom txd file <br>
+
+
 
 That's it.
