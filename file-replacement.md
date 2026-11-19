@@ -48,6 +48,10 @@ TXD are different, rather than having raw textures replacement like direct `png`
 This method also allows you to replace a texture inside the parent TXD that you are targeting. In order to do that, one of your TXD has to have a texture name that match the one you want to replace, if that happens, the game will skip the original texture and load yours instead.
 Say I want to replace or add texture for shadow's model, I'd do:
 
+`[character/Shadow.one]` <br>
+`texture.txd+=textures/MyCustomTex.TXD` <br>
+
+Basically:
 `[character/Shadow.one]` = Path of the .one <br>
 `texture.txd` += name of the TXD I want to append inside the original parent txd <br>
 `textures/MyCustomTex.TXD` = path of my custom txd file <br>
