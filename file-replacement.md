@@ -11,14 +11,14 @@ First, create a "game" folder in your mod's folder if you don't have one already
 
 1. Copy the file you want to edit
 2. Edit it using the tool of your choice
-3. Place the edited file in your mod's system folder, it must be named the same as the file you are replacing. For example if you are editing `GAMEPATH\game\character/shadow.one`, the edited file will be in `GAMEPATH\mods\YOURMOD\game\shadow.one`.
+3. Place the edited file in your mod's game folder, it must be named the same as the file you are replacing. For example if you are editing `GAMEPATH\game\character\shadow.one`, the edited file will be in `GAMEPATH\mods\YOURMOD\game\shadow.one`.
 
 The mod loader then links files on startup.
 
 # Individual File Replacement
 
-Individual file replacement is a powerful feature that allow you to replace a specific asset of an archive such as `.one` or `.afs` without replacing the entire archive, in other word, modA can replace for example the .dff file of Shadow.one, while modB will replace the .txd file of Shadow.one, none of the mods will replace the full archive which maximize compatibility.
-This method also allow you to replace a bunch of assets in many .one at all, such as events, useful for victory animation since each stage and mission clear is its own event.
+Individual file replacement is a powerful feature that allow you to replace a specific asset of an archive such as `.one` or `.afs` without replacing the entire archive, in other word, modA can replace for example the `.dff` file of Shadow.one, while modB will replace the .txd file of Shadow.one, none of the mods will replace the full archive which maximize compatibility.
+This method also allows you to replace a bunch of assets in many `.one` at once, useful for victory animation since each stage and mission clear is its own event.
 
 ## How Individual File Replacement Work
 
