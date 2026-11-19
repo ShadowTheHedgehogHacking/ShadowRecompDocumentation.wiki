@@ -7,11 +7,11 @@ If you have [[set up your mod|set-up-your-mod]], you should have a mod folder no
 
 # Basic file replacement
 
-First, create a "game" folder in your mod's folder if you don't have one already, then do the following:
+First, create a `game` folder in your mod's folder if you don't have one already, then do the following:
 
 1. Copy the file you want to edit
 2. Edit it using the tool of your choice
-3. Place the edited file in your mod's game folder, it must be named the same as the file you are replacing. For example if you are editing `GAMEPATH\game\character\shadow.one`, the edited file will be in `GAMEPATH\mods\YOURMOD\game\shadow.one`.
+3. Place the edited file in your mod's game folder, it must be named the same as the file you are replacing. For example if you are editing `GAMEPATH\game\character\shadow.one`, the edited file will be in `GAMEPATH\mods\YOURMOD\game\character\shadow.one`.
 
 The mod loader then links files on startup.
 
