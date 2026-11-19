@@ -51,7 +51,7 @@ Say I want to replace or add texture for shadow's model, I'd do:
 `[character/Shadow.one]` <br>
 `SHADOW.TXD+=textures/MyCustomTex.TXD` <br>
 
-Basically:
+Basically:<br>
 `[character/Shadow.one]` = Path of the .one <br>
 `SHADOW.TXD` += name of the TXD I want to append inside the original parent txd <br>
 `textures/MyCustomTex.TXD` = path of my custom txd file <br>
