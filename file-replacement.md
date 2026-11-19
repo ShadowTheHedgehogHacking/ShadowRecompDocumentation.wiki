@@ -34,7 +34,7 @@ Say I want to replace only Shadow's model, I'd do:
 `SHADOW!LOCATOR.DFF=model/MyCustomDff.DFF` <br>
 
 Basically:<br>
-`[character/Shadow.one]` = Path of the .one <br>
+`[character/Shadow.one]` = Path of the `.one` <br>
 `SHADOW!LOCATOR.DFF` = name of the dff I want to replace inside the .one <br>
 `model/MyCustomDff.DFF` = path of my custom dff file <br>
 
@@ -52,8 +52,8 @@ Say I want to replace or add texture for shadow's model, I'd do:
 `SHADOW.TXD+=textures/MyCustomTex.TXD` <br>
 
 Basically:<br>
-`[character/Shadow.one]` = Path of the .one <br>
-`SHADOW.TXD` += name of the TXD I want to append inside the original parent txd <br>
+`[character/Shadow.one]` = Path of the `.one` <br>
+`SHADOW.TXD` = name of the TXD I want to append inside the original parent txd <br>
 `textures/MyCustomTex.TXD` = path of my custom txd file <br>
 
 
