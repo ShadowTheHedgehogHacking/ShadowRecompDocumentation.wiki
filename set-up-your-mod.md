@@ -23,6 +23,6 @@ GameBananaItemId= (Game Banana Update)
 ```
 
 Now you can do one of the following:
-* [[Replace a game file|basic-file-replacement]]
+* [basic-file-replacement](https://github.com/ShadowTheHedgehogHacking/RecompDocumentation/wiki/file-replacement)
 * [[Add options to your Mod|Setting-up-a-Mod-Config-File]]
 * [[Add Mod Dependencies|Mod-Dependencies]]
