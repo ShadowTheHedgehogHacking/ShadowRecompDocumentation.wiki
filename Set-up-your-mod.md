@@ -3,7 +3,7 @@ You need this for any kind of mod you are making.
 1. Open the Mod Manager
 2. Click `Add Mod`
 3. Select `New Mod`
-4. Fill in the required informations.
+4. Fill in the required information.
 
 <img src="https://i.imgur.com/LJxnO2H.png" alt="drawing" width="500"/>  <br>
 <img src="https://i.imgur.com/o4Xta8T.png" alt="drawing2" width="500"/>
